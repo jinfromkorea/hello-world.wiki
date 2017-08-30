@@ -2,7 +2,7 @@ Welcome to the hello-world wiki!
 
 내 컴퓨터는 LG 노트북이고. Windows 7, 64bit 임.
 
-![my computer](./docs/my_computer.png)
+![my computer](https://github.com/jinfromkorea/hello-world/blob/master/docs/my_computer.png?raw=true)
 
 # nodejs
 [Nodejs](http://nodejs.org) 에서 LTS 버전으로 download 할끼다.
