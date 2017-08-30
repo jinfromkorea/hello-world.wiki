@@ -35,4 +35,4 @@ git config --global core.autocrlf true
 git config --global color.ui auto
 ```
 
-![git-bash](https://github.com/jinfromkorea/hello-world/blob/master/docs/git_bash_01.png?raw=true)
+![git-bash](https://github.com/jinfromkorea/hello-world/blob/master/docs/git_004_git_bash_01_config_01.png?raw=true)
