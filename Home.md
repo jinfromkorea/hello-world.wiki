@@ -1,5 +1,21 @@
 Welcome to the hello-world wiki!
 
+> https://github.com  ( jinfromkorea 로 가입했음 )  
+
+> https://git-scm.com ( Git-2.14.1-64-bit.exe 다운로드했음 ) 
+
+> https://desktop.github.com/ ( GitHubDesktopSetup.exe 다운로드했음 ) 
+
+> https://nodejs.org ( node-v6.11.2-x64.msi 다운로드했음 ) 
+
+> https://www.youtube.com/githubguides 유투브동영상
+
+
+
+
+***
+
+
 내 컴퓨터는 LG 노트북이고. Windows 7, 64bit 임.
 
 ![my computer](https://github.com/jinfromkorea/hello-world/blob/master/docs/my_computer.png?raw=true)
