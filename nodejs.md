@@ -26,11 +26,11 @@ Nodejs command prompt 실행해서 버전확인해보면..
 
 https://nodejs.org/en/about/ 에 나온 대로.. 따라하면. 
 
-![Nodejs 시작메뉴](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_explorer.png?raw=true)
+![on explorer](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_explorer.png?raw=true)
 
-![Nodejs 시작메뉴](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_server_launched.png?raw=true)
+![launch](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_server_launched.png?raw=true)
 
-![Nodejs 시작메뉴](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_source.png?raw=true)
+![source](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_source.png?raw=true)
 
-![Nodejs 시작메뉴](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_web.png?raw=true)
+![test](https://github.com/jinfromkorea/hello-world/blob/master/docs/nodejs_01_web.png?raw=true)
          
