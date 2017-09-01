@@ -16,7 +16,7 @@ Welcome to the hello-world wiki!
 
 > https://webrtc.org/
 
-> https://www.ruby-lang.org/en/
+> https://www.ruby-lang.org/en/ ( rubyinstaller-2.4.1-2-x64.exe 다운로드 했음 ) 
 
 > https://help.github.com/
 
