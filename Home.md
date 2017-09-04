@@ -28,5 +28,9 @@ Welcome to the hello-world wiki!
 
 > http://bundler.io/ 
 
+> https://atom.io/
+
+> http://fontawesome.io/
+
 
   
