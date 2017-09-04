@@ -24,6 +24,8 @@ Welcome to the hello-world wiki!
 * https://help.github.com/categories/customizing-github-pages/  Customizing GitHub Pages
 * https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/  
 
+> http://jekyllrb.com/
+
 > http://bundler.io/ 
 
 
